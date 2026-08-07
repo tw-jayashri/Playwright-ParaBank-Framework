@@ -34,7 +34,7 @@ export default defineConfig({
     // baseURL: 'http://localhost:3000',
     baseURL: 'https://parabank.parasoft.com/parabank',
 
-    headless: false,
+    headless: true,
 
     screenshot: 'only-on-failure',
 
