@@ -12,12 +12,16 @@ export default class LoginPage extends BasePage {
     }
 
     async login(username, password) {
+
         await this.username.fill(username);
         await this.password.fill(password);
         await this.loginButton.click();
+
     }
 
     async getErrorMessage() {
+
         return await this.errorMessage.textContent();
+
     }
 }

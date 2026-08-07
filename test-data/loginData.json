@@ -1,10 +1,20 @@
-{
-  "validUser": {
-    "username": "john",
-    "password": "demo"
-  },
-  "invalidUser": {
-    "username": "john",
-    "password": "wrongpassword"
-  }
-}
+[
+    {
+        "testName": "Valid Login",
+        "username": "john",
+        "password": "demo",
+        "expectedResult": "success"
+    },
+    {
+        "testName": "Invalid Password",
+        "username": "john",
+        "password": "wrongPassword",
+        "expectedResult": "failure"
+    },
+    {
+        "testName": "Invalid Username",
+        "username": "invalidUser123",
+        "password": "demo",
+        "expectedResult": "failure"
+    }
+]
