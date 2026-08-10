@@ -35,9 +35,9 @@ export default defineConfig({
     baseURL: 'https://parabank.parasoft.com/parabank',
 
     headless: true,
-
+    //screenshot: 'on',
     screenshot: 'only-on-failure',
-
+   // video: 'on',
     video: 'retain-on-failure',
     
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
